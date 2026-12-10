@@ -75,3 +75,55 @@ footer {
     gap: 8px;
   }
 }
+
+aside {
+  background-color: #242424;
+  border: 1px solid #3d3d3d;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+aside h2 {
+  color: #d97757;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.altemak,
+aside:first-of-type {
+  grid-area: altemak;
+}
+
+.altemak h2,
+aside:first-of-type h2 {
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #d97757;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid #3d3d3d;
+}
+
+.altemak ul {
+  list-style: none;
+  margin: 6px 0 12px 10px;
+}
+
+.altemak li {
+  margin: 4px 0;
+}
+
+.altemak a,
+aside:first-of-type a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.altemak a:hover,
+aside:first-of-type a:hover {
+  background-color: #d97757;
+  color: #ffffff;
+}
