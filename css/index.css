@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  grid-template-areas:
+    "header header"
+    "nav article"
+    "footer footer";
+}
+
+header {
+  grid-area: header;
+}
+
+nav {
+  grid-area: nav;
+}
+
+article {
+  grid-area: article;
+}
+
+footer {
+  grid-area: footer;
+}
+
+@media (max-width: 750px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "nav"
+      "article"
+      "footer";
+  }
+}

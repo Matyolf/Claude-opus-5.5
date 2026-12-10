@@ -1,24 +1,14 @@
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background-color: #121212;
-  color: #ffffff;
-  line-height: 1.6;
-  max-width: 1200px;
-  margin: 24px auto;
-  padding: 16px;
   display: grid;
   grid-template-columns: 1fr;
   grid-template-areas:
     "header"
     "main"
     "footer";
-  gap: 16px;
 }
 
 main {
@@ -29,108 +19,18 @@ main {
     "header header header"
     "altemak article kepek"
     "footer footer footer";
-  gap: 16px;
 }
 
 header {
   grid-area: header;
-  background-color: #d97757;
-  color: #ffffff;
-  padding: 20px 24px;
-  border-radius: 8px;
-  text-align: center;
-}
-
-header h1 {
-  font-size: 1.8rem;
-  margin-bottom: 8px;
-}
-
-header p {
-  font-size: 1.05rem;
-  margin-bottom: 14px;
-}
-
-header nav {
-  background-color: #1c1c1c;
-  border-radius: 6px;
-  padding: 10px 14px;
 }
 
 .header-nav {
-  list-style: none;
   display: grid;
-  grid-auto-flow: column;
-  justify-content: center;
-  gap: 16px;
 }
-
-.header-nav a {
-  display: block;
-  color: #ffffff;
-  text-decoration: none;
-  padding: 6px 12px;
-  border-radius: 4px;
-  font-weight: 600;
-}
-
-.header-nav a:hover {
-  background-color: #d97757;
-  color: #ffffff;
-}
-
-
 
 article {
   grid-area: article;
-  background-color: #242424;
-  border: 1px solid #3d3d3d;
-  border-radius: 8px;
-  padding: 24px;
-}
-
-article h2 {
-  color: #d97757;
-  font-size: 1.5rem;
-  margin-top: 16px;
-  margin-bottom: 12px;
-}
-
-article h2:first-child {
-  margin-top: 0;
-}
-
-article h3 {
-  color: #e8896a;
-  font-size: 1.2rem;
-  margin-top: 18px;
-  margin-bottom: 10px;
-}
-
-article p {
-  margin-bottom: 14px;
-}
-
-article ul {
-  margin: 10px 0 16px 22px;
-}
-
-article li {
-  margin-bottom: 8px;
-}
-
-article a {
-  color: #d97757;
-}
-
-.tipp {
-  background-color: #1a1a1a;
-  border-left: 4px solid #d97757;
-  padding: 12px 16px;
-  border-radius: 4px;
-  margin-top: 16px;
-  margin-bottom: 0;
-  color: #ffffff;
 }
 
 .kepek,
@@ -138,51 +38,14 @@ aside:nth-of-type(2) {
   grid-area: kepek;
 }
 
-.kep {
-  background-color: #1a1a1a;
-  border: 1px solid #3d3d3d;
-  border-radius: 6px;
-  padding: 14px;
-  margin-bottom: 12px;
-  text-align: center;
-}
-
-.kep:last-child {
-  margin-bottom: 0;
-}
-
-.ikon {
-  font-size: 2.5rem;
-  line-height: 1.2;
-  margin-bottom: 6px;
-}
-
-.kep p {
-  font-size: 0.95rem;
-  color: #e0e0e0;
-}
-
 .kepek img,
 aside:nth-of-type(2) img,
 article img {
   display: block;
-  max-width: 100%;
-  height: auto;
-  border-radius: 6px;
-}
-
-.kep img {
-  margin: 0 auto 8px auto;
 }
 
 footer {
   grid-area: footer;
-  background-color: #d97757;
-  color: #ffffff;
-  text-align: center;
-  padding: 14px;
-  border-radius: 8px;
-  font-size: 0.95rem;
 }
 
 @media (max-width: 900px) {
