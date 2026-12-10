@@ -11,6 +11,11 @@ body {
   line-height: 1.6;
 }
 
+.altemak,
+  aside:first-of-type {
+    grid-area: altemak;
+  }
+
 main {
   max-width: 1200px;
   margin: 24px auto;
@@ -19,7 +24,7 @@ main {
   grid-template-columns: 280px 1fr;
   grid-template-areas:
     "header header"
-    "nav article"
+    "altemak article"
     "footer footer";
   gap: 16px;
 }
